@@ -40,8 +40,26 @@
             <div class="hidden md:flex space-x-8">
                 <x-nav-link href="{{ url('/') }}" :active="request()->is('/')">Home</x-nav-link>
                 <x-nav-link href="{{ url('/about') }}" :active="request()->is('about')">About</x-nav-link>
-                <x-nav-link href="{{ url('/jobs') }}" :active="request()->is('jobs')">Jobs</x-nav-link>
                 <x-nav-link href="{{ url('/contact') }}" :active="request()->is('contact')">Contact</x-nav-link>
+                <!--Links for Authenticated Users-->
+                @auth
+                <x-nav-link href="{{ url('/jobs') }}" :active="request()->is('jobs')">Jobs</x-nav-link>
+                <x-nav-link href="{{ url('/dashboard') }}" :active="request()->is('dashboard')">Dashboard</x-nav-link>
+                <x-nav-link href="{{ url('/profile') }}" :active="request()->is('profile')">Profile</x-nav-link>
+<!-- Paste the Logout Form Here -->
+                <div class="ml-4 relative">
+                     <form method="POST" action="{{ route('logout') }}">
+                        @csrf
+                        <button type="submit" class="text-gray-500 hover:text-gray-900 font-medium">Log Out</button>
+                     </form>
+                </div>
+
+                @endauth
+                <!--Links for Unauthenticated Users-->
+                @guest
+                <x-nav-link href="{{ url('/login') }}" :active="request()->is('login')">Login</x-nav-link>
+                <x-nav-link href="{{ url('/register') }}" :active="request()->is('register')">Register</x-nav-link>
+                @endguest
             </div>
 
             <!-- Mobile Menu Button (Simple Placeholder) -->

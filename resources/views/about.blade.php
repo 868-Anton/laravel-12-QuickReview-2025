@@ -139,6 +139,22 @@
                                  <p class="text-gray-500 text-sm">Discovered the "Magic" command! Replaced 7 individual route definitions with a single <code>Route::resource()</code> line, drastically cleaning up <code>routes/web.php</code>.</p>
                              </div>
                         </div>
+
+                        <div class="flex items-start">
+                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                             <div class="ml-4">
+                                 <h3 class="font-semibold text-gray-900 leading-tight">Authentication with Breeze</h3>
+                                 <p class="text-gray-500 text-sm">Installed <strong>Laravel Breeze</strong> to scaffold a secure login system. Learned how Breeze's "takeover" works with separate layouts and how to integrate it back into my own designs.</p>
+                             </div>
+                        </div>
+
+                         <div class="flex items-start">
+                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                             <div class="ml-4">
+                                 <h3 class="font-semibold text-gray-900 leading-tight">Smart Layouts & Middleware</h3>
+                                 <p class="text-gray-500 text-sm">Unified the site's look by teaching the main layout to adapt. Used <code>@@auth</code> and <code>@@guest</code> blade directives to show/hide "Dashboard" and "Logout" buttons, and protected critical routes like Job Creation using <code>Route::middleware('auth')</code>.</p>
+                             </div>
+                        </div>
                     </div>
                 </section>
 

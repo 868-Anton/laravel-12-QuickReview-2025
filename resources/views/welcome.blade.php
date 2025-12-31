@@ -1,4 +1,4 @@
-<x-layout heading="Home">
+<x-layout heading="Dashboard">
     <!-- Hero Section -->
     <div class="bg-gradient-to-r from-blue-600 to-laravel text-white py-20 px-6">
         <div class="container mx-auto text-center">
@@ -94,6 +94,16 @@
                 <h3 class="text-xl font-bold mb-3 text-gray-900">Refactoring & Architecture</h3>
                 <p class="text-gray-600 leading-relaxed text-sm">
                      Moved logic to <strong>Controllers</strong>, implemented <strong>Route Model Binding</strong>, and simplified 7 routes into 1 with <strong>Resource Routing</strong>.
+                </p>
+            </div>
+
+            <!-- Step 8 -->
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition relative overflow-hidden group">
+               <div class="absolute top-0 right-0 bg-green-100 text-green-600 px-3 py-1 rounded-bl-lg text-xs font-bold font-mono">COMPLETED</div>
+                <div class="text-4xl mb-4 opacity-20 font-black text-gray-300 group-hover:text-purple-200 transition">08</div>
+                <h3 class="text-xl font-bold mb-3 text-gray-900">Authentication & Security</h3>
+                <p class="text-gray-600 leading-relaxed text-sm">
+                     Implemented <strong>Laravel Breeze</strong> for robust auth handling. Protected sensitive routes with Middleware and unified the UI with a smart <code>@@auth</code>-aware layout.
                 </p>
             </div>
 
