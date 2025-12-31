@@ -11,4 +11,10 @@ use HasFactory;
 protected $table = 'jobs_listings';
 
 protected $guarded = [];
+
+public function employer()
+{
+    // A Job "Belongs To" an Employer
+    return $this->belongsTo(Employer::class);
+}
 }

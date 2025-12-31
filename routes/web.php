@@ -1,25 +1,20 @@
 <?php
 
+use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\JobController;
 use Illuminate\Support\Facades\Route;
-use App\Models\Job;
+
 
 Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/contact', fn () => view('contact'));
-Route::get('/about', fn () => view('about'));
 
+// Public Job Board Routes
 
-Route::get('/jobs', function () {
-    return view('jobs', [
-        'jobs' => Job::all() // This fetches every row from 'job_listings'
-    ]);
-});    
+Route::resource('jobs', JobController::class);
+Route::get('jobs/{job}/delete', [JobController::class, 'delete']);
 
-Route::get('/jobs/{id}', function ($id) {
-    // find() is an Eloquent method that looks for the Primary Key (ID)
-    $job = Job::findOrFail($id);
-
-    return view('job', ['job' => $job]);
-});
+// Static Pages
+Route::view('/about', 'about');
+Route::view('/contact', 'contact');

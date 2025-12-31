@@ -43,7 +43,7 @@
                 <div class="text-4xl mb-4 opacity-20 font-black text-gray-300 group-hover:text-blue-200 transition">02</div>
                 <h3 class="text-xl font-bold mb-3 text-gray-900">Routing & Views</h3>
                 <p class="text-gray-600 leading-relaxed text-sm">
-                    Defining web routes, creating Blade views, and mastering <strong>Components</strong>. Built a global <code>&lt;x-layout&gt;</code> and reusable <code>&lt;x-nav-link&gt;</code> elements to style the UI efficiently.
+                    Defining web routes, creating Blade views, and mastering <strong>Components</strong>. Built a global <code>&lt;x-layout&gt;</code> and reusable UI elements.
                 </p>
             </div>
 
@@ -51,9 +51,49 @@
             <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition relative overflow-hidden group">
                <div class="absolute top-0 right-0 bg-green-100 text-green-600 px-3 py-1 rounded-bl-lg text-xs font-bold font-mono">COMPLETED</div>
                 <div class="text-4xl mb-4 opacity-20 font-black text-gray-300 group-hover:text-blue-200 transition">03</div>
-                <h3 class="text-xl font-bold mb-3 text-gray-900">Controllers & Models</h3>
+                <h3 class="text-xl font-bold mb-3 text-gray-900">Database & Models</h3>
                 <p class="text-gray-600 leading-relaxed text-sm">
-                    Connecting to the database with <strong>Eloquent Models</strong> and Migrations. Mastered <strong>Factories</strong> and <strong>Seeding</strong> to populate our app with realistic data instantly.
+                    Connecting to the database with <strong>Eloquent Models</strong> and Migrations. Mastered <strong>Factories</strong> and <strong>Seeding</strong> for instant dummy data.
+                </p>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition relative overflow-hidden group">
+               <div class="absolute top-0 right-0 bg-green-100 text-green-600 px-3 py-1 rounded-bl-lg text-xs font-bold font-mono">COMPLETED</div>
+                <div class="text-4xl mb-4 opacity-20 font-black text-gray-300 group-hover:text-purple-200 transition">04</div>
+                <h3 class="text-xl font-bold mb-3 text-gray-900">Relationships & Performance</h3>
+                <p class="text-gray-600 leading-relaxed text-sm">
+                     Mastering <code>belongsTo</code>/<code>hasMany</code> relationships, solving the <strong>N+1 problem</strong> with Eager Loading, and implementing Pagination.
+                </p>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition relative overflow-hidden group">
+               <div class="absolute top-0 right-0 bg-green-100 text-green-600 px-3 py-1 rounded-bl-lg text-xs font-bold font-mono">COMPLETED</div>
+                <div class="text-4xl mb-4 opacity-20 font-black text-gray-300 group-hover:text-purple-200 transition">05</div>
+                <h3 class="text-xl font-bold mb-3 text-gray-900">Forms & Validation</h3>
+                <p class="text-gray-600 leading-relaxed text-sm">
+                     Building secure forms with <strong>CSRF protection</strong> and implementing robust server-side validation with <code>request()->validate()</code>.
+                </p>
+            </div>
+
+            <!-- Step 6 -->
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition relative overflow-hidden group">
+               <div class="absolute top-0 right-0 bg-green-100 text-green-600 px-3 py-1 rounded-bl-lg text-xs font-bold font-mono">COMPLETED</div>
+                <div class="text-4xl mb-4 opacity-20 font-black text-gray-300 group-hover:text-purple-200 transition">06</div>
+                <h3 class="text-xl font-bold mb-3 text-gray-900">Full CRUD Mastery</h3>
+                <p class="text-gray-600 leading-relaxed text-sm">
+                     Implementing the complete <strong>Create, Read, Update, Delete</strong> lifecycle with resource routing and model binding.
+                </p>
+            </div>
+
+            <!-- Step 7 -->
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition relative overflow-hidden group">
+               <div class="absolute top-0 right-0 bg-green-100 text-green-600 px-3 py-1 rounded-bl-lg text-xs font-bold font-mono">COMPLETED</div>
+                <div class="text-4xl mb-4 opacity-20 font-black text-gray-300 group-hover:text-purple-200 transition">07</div>
+                <h3 class="text-xl font-bold mb-3 text-gray-900">Refactoring & Architecture</h3>
+                <p class="text-gray-600 leading-relaxed text-sm">
+                     Moved logic to <strong>Controllers</strong>, implemented <strong>Route Model Binding</strong>, and simplified 7 routes into 1 with <strong>Resource Routing</strong>.
                 </p>
             </div>
 

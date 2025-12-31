@@ -7,7 +7,7 @@
 
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             @foreach ($jobs as $job)
-                <a href="/jobs/{{ $job->id }}" class="group relative flex flex-col bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden">
+                <div class="group relative flex flex-col bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden">
                     <div class="absolute top-0 right-0 p-4">
                          <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-50 text-blue-700">
                            New
@@ -18,7 +18,7 @@
                         <div class="mb-4">
                             <p class="text-sm font-bold text-laravel uppercase tracking-widest">Listing #{{ $job->id }}</p>
                             <h3 class="mt-2 text-2xl font-bold text-gray-900 group-hover:text-laravel transition-colors">
-                                {{ $job->title }}
+                                <a href="/jobs/{{ $job->id }}">{{ $job->title }}</a>
                             </h3>
                         </div>
 
@@ -36,13 +36,22 @@
 
                     <div class="mt-auto px-8 py-4 bg-gray-50 border-t border-gray-100 flex justify-between items-center">
                         <span class="text-xs text-gray-400 font-medium">Posted {{ $job->created_at->diffForHumans() }}</span>
-                        <span class="text-laravel font-bold text-sm inline-flex items-center group-hover:translate-x-1 transition-transform">
-                            View Details
-                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-                        </span>
+                        
+                        <div class="flex items-center space-x-3">
+                             <a href="/jobs/{{ $job->id }}/edit" class="text-xs font-semibold text-gray-600 hover:text-laravel transition">Edit</a>
+                             <a href="/jobs/{{ $job->id }}/delete" class="text-xs font-semibold text-red-500 hover:text-red-700 transition">Delete</a>
+                             <a href="/jobs/{{ $job->id }}" class="text-laravel font-bold text-sm inline-flex items-center group-hover:translate-x-1 transition-transform ml-2">
+                                Details
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                            </a>
+                        </div>
                     </div>
-                </a>
+                </div>
             @endforeach
+        </div>
+
+        <div class="mt-10 flex justify-center">
+            {{ $jobs->links() }}
         </div>
     </div>
 </x-layout>

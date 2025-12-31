@@ -9,10 +9,17 @@
 
         <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100">
             <div class="bg-gradient-to-r from-blue-600 to-laravel px-10 py-12 text-white">
-                <div class="flex items-center space-x-2 text-blue-100 text-sm font-bold uppercase tracking-widest mb-4">
-                    <span>Listing #{{ $job->id }}</span>
-                    <span>•</span>
-                    <span>Full-time</span>
+                <div class="flex flex-col md:flex-row md:items-center justify-between mb-6">
+                    <div class="flex items-center space-x-2 text-blue-100 text-sm font-bold uppercase tracking-widest">
+                        <span>Listing #{{ $job->id }}</span>
+                        <span>•</span>
+                        <span>Full-time</span>
+                    </div>
+
+                    <div class="flex space-x-3 mt-4 md:mt-0">
+                         <a href="/jobs/{{ $job->id }}/edit" class="bg-white/20 hover:bg-white/30 text-white px-4 py-2 rounded-lg text-sm font-bold transition backdrop-blur-sm">Edit Job</a>
+                         <a href="/jobs/{{ $job->id }}/delete" class="bg-red-500/80 hover:bg-red-600 text-white px-4 py-2 rounded-lg text-sm font-bold transition backdrop-blur-sm shadow-sm">Delete</a>
+                    </div>
                 </div>
                 <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6">
                     {{ $job->title }}

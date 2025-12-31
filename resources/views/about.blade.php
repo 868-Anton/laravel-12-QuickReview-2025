@@ -69,9 +69,75 @@
                         <div class="flex items-start">
                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
                             <div class="ml-4">
-                                <h3 class="font-semibold text-gray-900">Factories & Seeding</h3>
-                                <p class="text-gray-500 text-sm">Generated 20+ realistic job records in seconds using <strong>Model Factories</strong> and <strong>Database Seeders</strong>. No more manual data entry!</p>
+                                <h3 class="font-semibold text-gray-900 leading-tight">Eloquent Relationships</h3>
+                                <p class="text-gray-500 text-sm">Unlocked the "Architect's Secret": connecting tables (Employers & Jobs) using <code>hasMany</code> and <code>belongsTo</code>. Mastered the magic of accessing related data like <code>$job->employer->name</code>.</p>
                             </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                            <div class="ml-4">
+                                <h3 class="font-semibold text-gray-900 leading-tight">The N+1 Problem</h3>
+                                <p class="text-gray-500 text-sm">Solved the classic "N+1" performance trap using <strong>Eager Loading</strong> (<code>with()</code>). Optimized database queries to keep the application lightning-fast as data grows.</p>
+                            </div>
+                        </div>
+
+
+                        <div class="flex items-start">
+                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                             <div class="ml-4">
+                                 <h3 class="font-semibold text-gray-900 leading-tight">Pagination & UX</h3>
+                                 <p class="text-gray-500 text-sm">Implemented <strong>Simple Pagination</strong> to manage large datasets gracefully. Polished the UI with centered navigation links for a premium user experience.</p>
+                             </div>
+                        </div>
+
+
+                        <div class="flex items-start">
+                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                             <div class="ml-4">
+                                 <h3 class="font-semibold text-gray-900 leading-tight">Forms & CSRF</h3>
+                                 <p class="text-gray-500 text-sm">Built a job creation form using proper <strong>GET</strong> (to show) and <strong>POST</strong> (to save) routing. Learned about <strong>CSRF protection</strong> (<code>@@csrf</code>) to secure forms against attacks.</p>
+                             </div>
+                        </div>
+
+                        <div class="flex items-start">
+                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                             <div class="ml-4">
+                                 <h3 class="font-semibold text-gray-900 leading-tight">Validation (The Gatekeeper)</h3>
+                                 <p class="text-gray-500 text-sm">Implemented robust form validation using <code>request()->validate()</code> to check data before it touches the database. Used <code>@@error</code> to show helpful feedback and <code>old()</code> to preserve input.</p>
+                             </div>
+                        </div>
+
+                        <div class="flex items-start">
+                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                             <div class="ml-4">
+                                 <h3 class="font-semibold text-gray-900 leading-tight">Full CRUD Mastery</h3>
+                                 <p class="text-gray-500 text-sm">Completed the circle of life for data! Implemented <strong>Edit</strong> and <strong>Update</strong> (<code>PATCH</code>) to modify records, and <strong>Delete</strong> (<code>DELETE</code>) to remove them, using proper routing and model injection.</p>
+                             </div>
+                        </div>
+
+                        <div class="flex items-start">
+                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                             <div class="ml-4">
+                                 <h3 class="font-semibold text-gray-900 leading-tight">Dedicated Controllers</h3>
+                                 <p class="text-gray-500 text-sm">Graduated from Closure-based routes to <strong>Controller Classes</strong>. Organized logic cleanly using <code>php artisan make:controller</code> and moved all request handling methods there.</p>
+                             </div>
+                        </div>
+
+                        <div class="flex items-start">
+                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                             <div class="ml-4">
+                                 <h3 class="font-semibold text-gray-900 leading-tight">Route Model Binding</h3>
+                                 <p class="text-gray-500 text-sm">Adopted the "Laravel Way" of injecting models directly. Updated methods to accept <code>Job $job</code> instead of <code>$id</code>, letting Laravel handle the fetching automatically.</p>
+                             </div>
+                        </div>
+
+                        <div class="flex items-start">
+                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                             <div class="ml-4">
+                                 <h3 class="font-semibold text-gray-900 leading-tight">Resource Routing</h3>
+                                 <p class="text-gray-500 text-sm">Discovered the "Magic" command! Replaced 7 individual route definitions with a single <code>Route::resource()</code> line, drastically cleaning up <code>routes/web.php</code>.</p>
+                             </div>
                         </div>
                     </div>
                 </section>
