@@ -7,14 +7,15 @@ use Illuminate\Database\Eloquent\Model;
 
 class Job extends Model
 {
-use HasFactory;
-protected $table = 'jobs_listings';
+    use HasFactory;
 
-protected $guarded = [];
+    protected $table = 'jobs_listings';
 
-public function employer()
-{
-    // A Job "Belongs To" an Employer
-    return $this->belongsTo(Employer::class);
-}
+    protected $guarded = [];
+
+    public function employer()
+    {
+        // A Job "Belongs To" an Employer
+        return $this->belongsTo(Employer::class);
+    }
 }

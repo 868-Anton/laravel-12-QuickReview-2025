@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Factories\Factory;
 /**
  * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\Job>
  */
-class JobFactory extends Factory    
+class JobFactory extends Factory
 {
     /**
      * Define the model's default state.
@@ -19,7 +19,7 @@ class JobFactory extends Factory
         return [
             'title' => fake()->jobTitle(),
             'salary' => fake()->numberBetween(10000, 100000),
-            
+            'employer_id' => \App\Models\Employer::factory(),
         ];
     }
 }

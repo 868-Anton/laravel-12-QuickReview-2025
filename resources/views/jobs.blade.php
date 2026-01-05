@@ -1,8 +1,12 @@
 <x-layout heading="Jobs Listing">
     <div class="space-y-10">
-        <section class="text-center pt-6 pb-8">
+        <section class="text-center pt-6 pb-8 relative">
              <h1 class="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">Available Positions</h1>
              <p class="mt-6 text-lg leading-8 text-gray-600">Find your dream job from our curated list of opportunities.</p>
+
+             <div class="absolute top-0 right-0 mt-6 mr-6">
+                 <a href="/jobs/create" class="rounded-md bg-laravel px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-red-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-laravel transition-colors">Create Job</a>
+             </div>
         </section>
 
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -38,7 +42,9 @@
                         <span class="text-xs text-gray-400 font-medium">Posted {{ $job->created_at->diffForHumans() }}</span>
                         
                         <div class="flex items-center space-x-3">
-                             <a href="/jobs/{{ $job->id }}/edit" class="text-xs font-semibold text-gray-600 hover:text-laravel transition">Edit</a>
+                             @can('edit', $job)
+                              <a href="/jobs/{{ $job->id }}/edit" class="text-xs font-semibold text-gray-600 hover:text-laravel transition">Edit</a>
+                             @endcan
                              <a href="/jobs/{{ $job->id }}/delete" class="text-xs font-semibold text-red-500 hover:text-red-700 transition">Delete</a>
                              <a href="/jobs/{{ $job->id }}" class="text-laravel font-bold text-sm inline-flex items-center group-hover:translate-x-1 transition-transform ml-2">
                                 Details

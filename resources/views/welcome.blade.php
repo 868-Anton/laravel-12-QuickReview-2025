@@ -103,7 +103,27 @@
                 <div class="text-4xl mb-4 opacity-20 font-black text-gray-300 group-hover:text-purple-200 transition">08</div>
                 <h3 class="text-xl font-bold mb-3 text-gray-900">Authentication & Security</h3>
                 <p class="text-gray-600 leading-relaxed text-sm">
-                     Implemented <strong>Laravel Breeze</strong> for robust auth handling. Protected sensitive routes with Middleware and unified the UI with a smart <code>@@auth</code>-aware layout.
+                     Implemented <strong>Laravel Breeze</strong> for robust auth handling. Protected sensitive routes with Middleware and unified the UI with a smart <code>@auth</code>-aware layout.
+                </p>
+            </div>
+
+            <!-- Step 9 -->
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition relative overflow-hidden group">
+               <div class="absolute top-0 right-0 bg-green-100 text-green-600 px-3 py-1 rounded-bl-lg text-xs font-bold font-mono">COMPLETED</div>
+                <div class="text-4xl mb-4 opacity-20 font-black text-gray-300 group-hover:text-purple-200 transition">09</div>
+                <h3 class="text-xl font-bold mb-3 text-gray-900">Authorization & Policies</h3>
+                <p class="text-gray-600 leading-relaxed text-sm">
+                     Protecting resources with <strong>Policies</strong> and <strong>Gates</strong>. Ensuring users can only edit/delete their own jobs.
+                </p>
+            </div>
+
+            <!-- Step 10 -->
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition relative overflow-hidden group">
+               <div class="absolute top-0 right-0 bg-green-100 text-green-600 px-3 py-1 rounded-bl-lg text-xs font-bold font-mono">COMPLETED</div>
+                <div class="text-4xl mb-4 opacity-20 font-black text-gray-300 group-hover:text-purple-200 transition">10</div>
+                <h3 class="text-xl font-bold mb-3 text-gray-900">Mailers & Notifications</h3>
+                <p class="text-gray-600 leading-relaxed text-sm">
+                     Sending emails using <strong>Mailables</strong>. Configuring mail drivers and queuing emails for performance.
                 </p>
             </div>
 

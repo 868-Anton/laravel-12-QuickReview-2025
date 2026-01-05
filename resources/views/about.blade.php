@@ -155,6 +155,22 @@
                                  <p class="text-gray-500 text-sm">Unified the site's look by teaching the main layout to adapt. Used <code>@@auth</code> and <code>@@guest</code> blade directives to show/hide "Dashboard" and "Logout" buttons, and protected critical routes like Job Creation using <code>Route::middleware('auth')</code>.</p>
                              </div>
                         </div>
+
+                        <div class="flex items-start">
+                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                             <div class="ml-4">
+                                 <h3 class="font-semibold text-gray-900 leading-tight">Authorization (The Bouncer)</h3>
+                                 <p class="text-gray-500 text-sm">Used <code>php artisan make:policy</code> to create <code>JobPolicy</code>. Registered policies and used <code>$this->authorize()</code> to lock down actions so users can only touch their own data.</p>
+                             </div>
+                        </div>
+
+                        <div class="flex items-start">
+                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                             <div class="ml-4">
+                                 <h3 class="font-semibold text-gray-900 leading-tight">Sending Emails</h3>
+                                 <p class="text-gray-500 text-sm">Created Mailables (`JobPosted`) and used <code>Mail::to()->send()</code>. Visualized emails with the <code>log</code> driver and TablePlus/Mailpit.</p>
+                             </div>
+                        </div>
                     </div>
                 </section>
 

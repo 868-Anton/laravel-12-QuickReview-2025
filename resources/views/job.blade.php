@@ -17,7 +17,9 @@
                     </div>
 
                     <div class="flex space-x-3 mt-4 md:mt-0">
+                        @can('edit', $job)
                          <a href="/jobs/{{ $job->id }}/edit" class="bg-white/20 hover:bg-white/30 text-white px-4 py-2 rounded-lg text-sm font-bold transition backdrop-blur-sm">Edit Job</a>
+                        @endcan
                          <a href="/jobs/{{ $job->id }}/delete" class="bg-red-500/80 hover:bg-red-600 text-white px-4 py-2 rounded-lg text-sm font-bold transition backdrop-blur-sm shadow-sm">Delete</a>
                     </div>
                 </div>

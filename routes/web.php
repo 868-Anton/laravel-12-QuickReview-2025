@@ -1,24 +1,24 @@
 <?php
 
-use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\JobController;
+use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 
-//Public Routes
+// Public Routes
 Route::view('/', 'welcome');
 Route::view('/about', 'about');
 Route::view('/contact', 'contact');
 
-//Protected Routes
-Route::middleware('auth')->group(function (){
-Route::resource('jobs', JobController::class);
-Route::get('jobs/{job}/delete', [JobController::class, 'delete']);
-Route::get('/jobs/create', [JobController::class, 'create']);
-Route::post('/jobs', [JobController::class, 'store']);
+// Protected Routes
+Route::middleware('auth')->group(function () {
+    Route::resource('jobs', JobController::class);
+    Route::get('jobs/{job}/delete', [JobController::class, 'delete']);
+    Route::get('/jobs/create', [JobController::class, 'create']);
+    Route::post('/jobs', [JobController::class, 'store']);
 
 });
 
-//Auth Routes
+// Auth Routes
 Route::get('/dashboard', function () {
     return view('dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');
