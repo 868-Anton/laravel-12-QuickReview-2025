@@ -103,7 +103,7 @@
                 <div class="text-4xl mb-4 opacity-20 font-black text-gray-300 group-hover:text-purple-200 transition">08</div>
                 <h3 class="text-xl font-bold mb-3 text-gray-900">Authentication & Security</h3>
                 <p class="text-gray-600 leading-relaxed text-sm">
-                     Implemented <strong>Laravel Breeze</strong> for robust auth handling. Protected sensitive routes with Middleware and unified the UI with a smart <code>@auth</code>-aware layout.
+                     Implemented <strong>Laravel Breeze</strong> for robust auth handling. Protected sensitive routes with Middleware and unified the UI with a smart <code>@@auth</code>-aware layout.
                 </p>
             </div>
 
