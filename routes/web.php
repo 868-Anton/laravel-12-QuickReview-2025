@@ -8,10 +8,11 @@ use Illuminate\Support\Facades\Route;
 Route::view('/', 'welcome');
 Route::view('/about', 'about');
 Route::view('/contact', 'contact');
+Route::resource('jobs', JobController::class)->only(['index']);
 
 // Protected Routes
 Route::middleware('auth')->group(function () {
-    Route::resource('jobs', JobController::class);
+    Route::resource('jobs', JobController::class)->except(['index']);
     Route::get('jobs/{job}/delete', [JobController::class, 'delete']);
     Route::get('/jobs/create', [JobController::class, 'create']);
     Route::post('/jobs', [JobController::class, 'store']);

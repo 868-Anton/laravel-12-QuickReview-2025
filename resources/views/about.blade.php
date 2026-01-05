@@ -171,6 +171,22 @@
                                  <p class="text-gray-500 text-sm">Created Mailables (`JobPosted`) and used <code>Mail::to()->send()</code>. Visualized emails with the <code>log</code> driver and TablePlus/Mailpit.</p>
                              </div>
                         </div>
+
+                        <div class="flex items-start">
+                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                             <div class="ml-4">
+                                 <h3 class="font-semibold text-gray-900 leading-tight">Vite & Tailwind Configuration</h3>
+                                 <p class="text-gray-500 text-sm">Solved the "Mixed Content" puzzle! Configured <code>vite.config.js</code> with <code>detectTls</code> for Herd and created a missing <code>postcss.config.js</code> to get Tailwind compiled correctly.</p>
+                             </div>
+                        </div>
+
+                        <div class="flex items-start">
+                             <div class="flex-shrink-0 h-6 w-6 rounded-full bg-green-100 flex items-center justify-center text-green-600 mt-1">✓</div>
+                             <div class="ml-4">
+                                 <h3 class="font-semibold text-gray-900 leading-tight">Automated Testing (Pest)</h3>
+                                 <p class="text-gray-500 text-sm">Moved beyond manual checking. Wrote robust Feature tests to verify guest redirects, authenticated access, and even asserted that emails were queued properly using <code>Mail::fake()</code>.</p>
+                             </div>
+                        </div>
                     </div>
                 </section>
 

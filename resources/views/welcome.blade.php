@@ -1,4 +1,5 @@
 <x-layout heading="Dashboard">
+
     <!-- Hero Section -->
     <div class="bg-gradient-to-r from-blue-600 to-laravel text-white py-20 px-6">
         <div class="container mx-auto text-center">
@@ -124,6 +125,26 @@
                 <h3 class="text-xl font-bold mb-3 text-gray-900">Mailers & Notifications</h3>
                 <p class="text-gray-600 leading-relaxed text-sm">
                      Sending emails using <strong>Mailables</strong>. Configuring mail drivers and queuing emails for performance.
+                </p>
+            </div>
+
+            <!-- Step 11 -->
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition relative overflow-hidden group">
+               <div class="absolute top-0 right-0 bg-green-100 text-green-600 px-3 py-1 rounded-bl-lg text-xs font-bold font-mono">COMPLETED</div>
+                <div class="text-4xl mb-4 opacity-20 font-black text-gray-300 group-hover:text-purple-200 transition">11</div>
+                <h3 class="text-xl font-bold mb-3 text-gray-900">Taming the Frontend</h3>
+                <p class="text-gray-600 leading-relaxed text-sm">
+                     Fixed mixed-content issues with <strong>Vite</strong> & <strong>Herd</strong> using <code>detectTls</code>. Configured <strong>PostCSS</strong> to correctly compile Tailwind CSS v3.
+                </p>
+            </div>
+
+            <!-- Step 12 -->
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition relative overflow-hidden group">
+               <div class="absolute top-0 right-0 bg-green-100 text-green-600 px-3 py-1 rounded-bl-lg text-xs font-bold font-mono">COMPLETED</div>
+                <div class="text-4xl mb-4 opacity-20 font-black text-gray-300 group-hover:text-purple-200 transition">12</div>
+                <h3 class="text-xl font-bold mb-3 text-gray-900">Automated Testing</h3>
+                <p class="text-gray-600 leading-relaxed text-sm">
+                     Wrote Feature tests using <strong>Pest</strong>. Verified job reachability, guest protection, and mail queuing assertions.
                 </p>
             </div>
 
